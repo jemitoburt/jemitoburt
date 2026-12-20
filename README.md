@@ -24,7 +24,7 @@ These older public repositories are kept for reference only. They have not been 
 ## GitHub signal
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jemitoburt/jemitoburt/d2041b6354bf1808401343825b4be7f13d04fd95/profile/stats.svg" alt="GitHub statistics" />
+  <img src="https://raw.githubusercontent.com/jemitoburt/jemitoburt/8d9ef8146923953bf7309ded6cd06c6f807f0fb9/profile/stats.svg" alt="GitHub statistics" />
 </p>
 
 ## What I work with
